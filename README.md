@@ -12,7 +12,6 @@
 
 ## Website : https://sanskarjaiswal.in/
 
-<br>
 
-Join our Contribution Team
-Form - https://forms.gle/ARRiEnd61JPYEBhM8
+<br>
+# CLOSED PROJECT
