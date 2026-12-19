@@ -10,7 +10,7 @@
 <br>
 <br>
 
-## Website : https://sanskarjaiswal.in/
+## Website : https://royalkingsj.github.io/mit-attendance-calculator/
 
 
 <br>
