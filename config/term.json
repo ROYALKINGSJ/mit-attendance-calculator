@@ -1,0 +1,13 @@
+{
+  "id": "2026-27-sem4",
+  "institution": "MIT Bengaluru",
+  "year": 2,
+  "semester": 4,
+  "calendarStart": "2027-01-04",
+  "teachingEnd": "2027-04-23",
+  "calendarEnd": "2027-05-31",
+  "provisional": true,
+  "defaultTarget": 75,
+  "closures": [],
+  "overrides": {}
+}

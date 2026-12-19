@@ -1,0 +1,16 @@
+---
+layout: null
+---
+[
+{%- assign emitted = false -%}
+{%- assign files = site.static_files | sort: "path" -%}
+{%- for file in files -%}
+  {%- assign directory = file.path | remove: file.name -%}
+  {%- assign extension = file.extname | downcase -%}
+  {%- if directory == "/data/" and extension == ".json" and file.name != "example.json" -%}
+    {%- if emitted -%},{%- endif -%}
+    {{- file.name | jsonify -}}
+    {%- assign emitted = true -%}
+  {%- endif -%}
+{%- endfor -%}
+]

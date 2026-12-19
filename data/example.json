@@ -1,0 +1,43 @@
+{
+  "_guide": [
+    "Copy this file in data/ and rename the copy, for example section-a.json. Use lowercase letters, numbers and hyphens in the filename.",
+    "Set a unique id and the section label students should see, for example Section A / CS1, Section B / CS2, or Section Z / EEE4. Keep the id stable so saved plans still match.",
+    "List each course in courses with its code and display name. Replace every example course and slot with your verified timetable.",
+    "Under week, use Mon, Tue, Wed, Thu, Fri, Sat or Sun. Leave out days with no classes. Add one object per class with its own unique id, course code, 24-hour start/end times, room and attendance units.",
+    "Use units: 1 for a single attendance entry. If SLCM records a lab block as two entries, use units: 2. Split it into separate slots if students can miss the hours independently.",
+    "Calendar dates, holidays, timetable overrides and target defaults live in config/term.json. See README.md for examples.",
+    "Upload the new JSON files to data/ in the GitHub Pages publishing branch. Standard branch-based Pages and the included local server discover them automatically. The example disappears when real sections are present."
+  ],
+  "id": "example",
+  "label": "Section A / CS1",
+  "courses": {
+    "DS": "Data Structures",
+    "DM": "Discrete Mathematics",
+    "CN": "Computer Networks",
+    "DL": "Digital Logic",
+    "LAB": "Systems Lab"
+  },
+  "week": {
+    "Mon": [
+      {"id":"mon-ds","course":"DS","start":"09:00","end":"09:50","room":"B-201","units":1},
+      {"id":"mon-dm","course":"DM","start":"10:00","end":"10:50","room":"B-201","units":1},
+      {"id":"mon-lab","course":"LAB","start":"14:00","end":"16:00","room":"Lab 2","units":1}
+    ],
+    "Tue": [
+      {"id":"tue-cn","course":"CN","start":"09:00","end":"09:50","room":"B-204","units":1},
+      {"id":"tue-dl","course":"DL","start":"11:00","end":"11:50","room":"B-201","units":1}
+    ],
+    "Wed": [
+      {"id":"wed-dm","course":"DM","start":"09:00","end":"09:50","room":"B-201","units":1},
+      {"id":"wed-ds","course":"DS","start":"11:00","end":"11:50","room":"B-201","units":1}
+    ],
+    "Thu": [
+      {"id":"thu-cn","course":"CN","start":"09:00","end":"09:50","room":"B-204","units":1},
+      {"id":"thu-lab","course":"LAB","start":"14:00","end":"16:00","room":"Lab 2","units":1}
+    ],
+    "Fri": [
+      {"id":"fri-dl","course":"DL","start":"09:00","end":"09:50","room":"B-201","units":1},
+      {"id":"fri-ds","course":"DS","start":"10:00","end":"10:50","room":"B-201","units":1}
+    ]
+  }
+}
